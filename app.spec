@@ -51,7 +51,6 @@ a = Analysis(
         "fontTools",
         "fontTools.pens.svgPathPen",
         "fontTools.varLib.instancer",
-        "svgpathtools",
         "cryptography",
         "cryptography.hazmat.primitives.ciphers.aead",
         "PySide6.QtCore",
@@ -62,6 +61,10 @@ a = Analysis(
     hooksconfig={},
     runtime_hooks=[],
     excludes=[
+        "numpy",
+        "scipy",
+        "svgpathtools",
+        "svgwrite",
         "tkinter",
         "PySide6.QtNetwork",
         "PySide6.QtQml",

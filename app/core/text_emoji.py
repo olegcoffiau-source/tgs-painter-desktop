@@ -9,7 +9,7 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont, TTLibError
 from fontTools.varLib.instancer import instantiateVariableFont
-from svgpathtools import Arc, CubicBezier, Line, QuadraticBezier, parse_path
+from .svg_paths import Arc, CubicBezier, Line, QuadraticBezier, parse_path
 
 from .constants import TEXT_PACKS
 from .lottie_utils import (
