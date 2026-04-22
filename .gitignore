@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec.bak
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.env
+.wine-tgs/
+*.log
